@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="متفوقين تالتة إعدادي - منصتك التعليمية للمراجعات والاختبارات والملخصات."
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <title>الاختبارات الإلكترونية</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <a href="#" class="latest-news">آخر الأخبار</a>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="../index.html">
+          <span class="logo">ا</span><span>الأبطال</span>
+        </a>
+        <nav class="links">
+          <a href="../index.html">الرئيسية</a>
+          <a href="molakhasat.html">الملخصات</a>
+          <a href="files.html">المذكرات</a>
+          <a href="exams.html">الاختبارات</a>
+          <a href="about.html">عن القناة</a>
+        </nav>
+        <div class="nav-actions">
+          <a
+            class="icon"
+            href="https://whatsapp.com/channel/0029VbEGvWd8F2pCT58Ncw2e"
+            target="_blank"
+            rel="noopener"
+            aria-label="واتساب"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <button
+            class="menu-btn"
+            onclick="toggleMenu()"
+            aria-label="فتح القائمة"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-links" id="mobileLinks">
+        <a href="../index.html">الرئيسية</a>
+        <a href="molakhasat.html">المواد الدراسية</a>
+        <a href="files.html">المذكرات</a>
+        <a href="exams.html">الاختبارات</a>
+        <a href="about.html">عن القناة</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="exams">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>الاختبارات الإلكترونية</h2>
+              <p>اتدرب باستمرار، فكل سؤال بيقربك من هدفك.</p>
+            </div>
+          </div>
+          <div class="exam-search">
+            <label class="sr-only" for="examSearch">ابحث عن اختبار</label>
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input
+              id="examSearch"
+              type="search"
+              placeholder="ابحث باسم الاختبار أو المادة..."
+              autocomplete="off"
+            />
+          </div>
+          <p class="exam-search-empty" id="examSearchEmpty" hidden>
+            لا توجد اختبارات مطابقة لبحثك.
+          </p>
+          <div class="exam-wrap">
+            <div class="exam-card-wrapper derasat">
+              <h2>اختبارات الدراسات</h2>
+              <div class="content"></div>
+            </div>
+
+            <div class="exam-card-wrapper olom">
+              <h2>اختبارات العلوم</h2>
+              <div class="content"></div>
+            </div>
+
+            <div class="exam-card-wrapper english">
+              <h2>اختبارات إنجليزي</h2>
+              <div class="content"></div>
+            </div>
+
+            <div class="exam-card-wrapper math">
+              <h2>اختبارات الرياضيات</h2>
+              <div class="content"></div>
+            </div>
+
+            <div class="exam-card-wrapper arabic">
+              <h2>اختبارات اللغة العربية</h2>
+              <div class="content"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-row">
+          <div>
+            <div class="footer-brand">متفوقين تالتة إعدادي</div>
+            <div class="footer-note">معًا نحو النجاح والتفوق 🌟</div>
+          </div>
+          <div class="social">
+            <a href="molakhasat.html">المواد</a>
+            <a href="files.html">المذكرات</a>
+            <a href="exams.html">الاختبارات</a>
+          </div>
+        </div>
+        <div class="copyright">
+          © 2026 متفوقين تالتة إعدادي — جميع الحقوق محفوظة
+        </div>
+      </div>
+    </footer>
+
+    <section class="news">
+      <span class="close" onclick="closeSubject()">إغلاق</span>
+      <div class="head">
+        <h1>آخر <span>الأخبار والقرارات</span></h1>
+      </div>
+      <div class="content"></div>
+    </section>
+
+    <script src="../js%20files/exams_script.js"></script>
+    <script src="../js%20files/news.js"></script>
+    <script src="../js%20files/modal_history.js"></script>
+  </body>
+</html>
